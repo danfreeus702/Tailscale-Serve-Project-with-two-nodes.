@@ -1,0 +1,7 @@
+#!/sbin/openrc-run
+description="Tailscale daemon"
+command="/usr/sbin/tailscaled"
+command_background="yes"
+pidfile="/run/tailscaled.pid"
+command_args="--state=/var/lib/tailscale/tailscaled.state --socket=/run/tailscale/tailscaled.sock --port=41641"
+depend() { need net; after net; }

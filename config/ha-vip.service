@@ -1,0 +1,11 @@
+[Unit]
+Description=HA VIP 192.168.10.171 on vmbr0 for tailscale-serve load balancer
+After=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=-/usr/sbin/ip addr add 192.168.10.171/32 dev vmbr0
+RemainAfterExit=yes
+
+[Install]
+WantedBy=multi-user.target

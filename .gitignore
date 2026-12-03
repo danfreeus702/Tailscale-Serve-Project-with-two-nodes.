@@ -1,0 +1,6 @@
+# no secrets ever enter this repo
+*.pem
+*.key
+authkey*.txt
+*pass*.txt
+.DS_Store
