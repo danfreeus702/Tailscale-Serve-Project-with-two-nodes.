@@ -14,6 +14,6 @@ tailscale serve --bg --https=8007 --set-path=/ https+insecure://192.168.10.101:8
 tailscale serve --bg --https=8008 --set-path=/ http://192.168.10.11:8008
 tailscale serve --bg --https=8080 --set-path=/ http://192.168.10.12:80
 tailscale serve --bg --https=8081 --set-path=/ http://192.168.10.21:8081
-tailscale serve --bg --https=8097 --set-path=/ http://192.168.10.21:8097
+tailscale serve --bg --https=8097 --set-path=/ http://192.168.10.21:8096
 tailscale serve --bg --https=9443 --set-path=/ http://192.168.10.14:9002
 tailscale serve --bg --https=10443 --set-path=/ http://192.168.10.21:9000
